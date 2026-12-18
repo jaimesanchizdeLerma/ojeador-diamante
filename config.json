@@ -1,0 +1,118 @@
+{
+  "candidate": {
+    "name": "Candidato",
+    "base": "",
+    "email": "",
+    "salary_range": "",
+    "target_roles": []
+  },
+  "search": {
+    "exclude_title": [
+      "intern",
+      "internship",
+      "trainee",
+      "apprentice",
+      "graduate",
+      "becario",
+      "prácticas"
+    ],
+    "include_title": [
+      "solutions engineer",
+      "sales engineer",
+      "pre-sales",
+      "presales",
+      "preventa",
+      "technical consultant",
+      "implementation consultant",
+      "customer engineer",
+      "integration",
+      "solution engineer"
+    ],
+    "profile_words": [
+      "hotel",
+      "pms",
+      "api",
+      "sql",
+      "python",
+      "saas",
+      "demo",
+      "automation",
+      "ollama",
+      "n8n"
+    ],
+    "boost_keywords": [
+      "hotel",
+      "pms",
+      "api",
+      "sql",
+      "python",
+      "saas",
+      "demo",
+      "automation",
+      "ollama",
+      "n8n"
+    ],
+    "geo_ok": [
+      "remote",
+      "remoto",
+      "emea",
+      "europe",
+      "europa"
+    ],
+    "geo_medio": [],
+    "geo_ko": [
+      "united states",
+      "usa",
+      "ee. uu.",
+      "eeuu"
+    ],
+    "geo_ko_estados": [
+      "new york",
+      "california",
+      "texas",
+      "washington",
+      "florida"
+    ],
+    "penalty_keywords": {
+      "5+ years": 12,
+      "8+ years": 20,
+      "10+ years": 25,
+      "native german": 25
+    },
+    "title_penalty": {
+      "senior": 8,
+      "staff": 12,
+      "principal": 16
+    },
+    "min_score": 35
+  },
+  "sources": {
+    "greenhouse": {
+      "enabled": true,
+      "companies": []
+    },
+    "ashby": {
+      "enabled": true,
+      "companies": []
+    },
+    "lever": {
+      "enabled": false,
+      "companies": []
+    },
+    "arbeitnow": {
+      "enabled": true,
+      "max_pages": 3
+    }
+  },
+  "ollama": {
+    "model": "qwen2.5:7b",
+    "url": "http://localhost:11434/api/generate",
+    "timeout": 120
+  },
+  "limits": {
+    "max_per_day": 25,
+    "max_tailor_per_run": 10
+  },
+  "db_path": "data/ojeador.db",
+  "out_dir": "out"
+}
